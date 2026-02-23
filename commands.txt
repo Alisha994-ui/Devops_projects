@@ -63,3 +63,29 @@ kubectl logs pod_name
 kubectl exec -it pod_name -- /bin/bash
 kubectl get all
 kubectl get pods -o wide
+
+# Git / GitHub
+git config --global user.name "Alisha Khurshid"
+git config --global user.email "khurshidalisha918@gmail.com"
+mkdir myproject
+cd myproject
+git init
+git status
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/username/repo.git
+git push -u origin main
+git checkout -b staging
+git checkout main
+git merge staging
+git branch
+git branch -a
+git pull origin main
+
+# Docker Hub
+docker build -t myapp:1.0 .
+docker run -d -p 8080:80 myapp:1.0
+docker tag myapp:1.0 username/myapp:1.0
+docker login
+docker push username/myapp:1.0
+docker pull username/myapp:1.0
