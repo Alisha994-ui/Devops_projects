@@ -1,0 +1,65 @@
+ls
+cd
+pwd
+mkdir
+rm
+cp
+mv
+chmod
+chown
+top
+ps
+grep
+find
+nano
+cat
+man ls
+history
+df -h
+free -m
+
+# Docker Commands
+docker --version
+docker info
+docker images
+docker pull nginx
+docker build -t myapp:1.0 .
+docker rmi image_id
+docker ps
+docker ps -a
+docker run -d -p 8080:80 nginx
+docker exec -it container_id bash
+docker stop container_id
+docker start container_id
+docker rm container_id
+docker volume ls
+docker volume create myvolume
+docker network ls
+docker network create mynetwork
+docker logs container_id
+docker logs -f container_id
+docker-compose up -d
+docker-compose down
+docker-compose build
+
+# Kubernetes Commands
+kubectl version
+kubectl cluster-info
+kubectl get nodes
+kubectl get pods
+kubectl describe pod pod_name
+kubectl delete pod pod_name
+kubectl create deployment myapp --image=nginx
+kubectl get deployments
+kubectl scale deployment myapp --replicas=3
+kubectl delete deployment myapp
+kubectl expose deployment myapp --type=NodePort --port=80
+kubectl get services
+kubectl describe service myapp
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+kubectl delete -f deployment.yaml
+kubectl logs pod_name
+kubectl exec -it pod_name -- /bin/bash
+kubectl get all
+kubectl get pods -o wide
